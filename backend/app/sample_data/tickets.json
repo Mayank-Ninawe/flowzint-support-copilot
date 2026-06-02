@@ -1,1 +1,37 @@
- 
+[
+  {
+    "customer_name": "Rohit Sharma",
+    "channel": "chat",
+    "language": "en",
+    "status": "open",
+    "transcript": "Customer: Hi, I ordered a blue t-shirt 5 days ago but I received a red one. I want to return it.\nAgent: Hello Rohit, thank you for reaching out to QuickShop. I understand your concern.\nCustomer: When will I get my refund?\nAgent: Since you received a wrong product, you are eligible for a full refund. Please share a photo of the product received.\nCustomer: Okay I will send it now. How many days will the refund take?\nAgent: Once we verify the photo, the refund will be processed within 5 business days to your original payment method.\nCustomer: Alright, thank you.\nAgent: Your ticket number is QS-10234. Have a great day!"
+  },
+  {
+    "customer_name": "Priya Nair",
+    "channel": "chat",
+    "language": "en",
+    "status": "open",
+    "transcript": "Customer: I want to cancel my order. I placed it 3 hours ago.\nAgent: Hi Priya! Unfortunately, orders can only be cancelled within 2 hours of placement. Your order was placed 3 hours ago so it may have already been dispatched.\nCustomer: This is ridiculous. I don't want the product anymore.\nAgent: I completely understand your frustration and I apologize for the inconvenience. Let me check the dispatch status for you.\nAgent: I can see the order is already with our delivery partner. Once you receive it, you can initiate a return within 7 days for a full refund.\nCustomer: Fine. But this policy is very bad.\nAgent: I understand, and I have noted your feedback. Your ticket number is QS-10235. Is there anything else I can help you with?"
+  },
+  {
+    "customer_name": "Aakash Verma",
+    "channel": "call",
+    "language": "hi-en",
+    "status": "open",
+    "transcript": "Customer: Bhai mera product 10 din pehle aaya tha aur abhi tak kaam nahi kar raha. Main return karna chahta hoon.\nAgent: Aakash ji, aapko inconvenience ke liye maafi chahta hoon. Aapka order 10 din pehle deliver hua hai.\nCustomer: Haan toh refund milega ya nahi?\nAgent: Sir, hamari policy ke according 7 din ke baad return eligible nahi hota, lekin agar product defective hai toh hum uska replacement ya refund process kar sakte hain.\nCustomer: Haan defective hai, switch on hi nahi ho raha.\nAgent: Theek hai sir, aapko ek photo ya short video send karni hogi proof ke liye. Uske baad 5 business days mein replacement ya refund dono mein se ek arrange kar denge.\nCustomer: Okay bhai. Kab tak hoga?\nAgent: 5 business days, sir. Aapka ticket number hai QS-10236. Koi aur kaam ho toh batayein."
+  },
+  {
+    "customer_name": "Sneha Kulkarni",
+    "channel": "chat",
+    "language": "en",
+    "status": "open",
+    "transcript": "Customer: Hello. I want a refund. I returned my order 4 days ago and still no refund.\nAgent: Hi Sneha, sorry to hear that. Let me check the status of your return.\nAgent: I can see your return was picked up 4 days ago. The refund is being processed and will be credited within 5–7 business days from pickup date.\nCustomer: So how many more days?\nAgent: You should receive it within 3 more business days. If not received by then, please contact us again and we will escalate it to our finance team.\nCustomer: Okay. Can I speak to a manager?\nAgent: Of course, I can escalate this to a supervisor who will get back to you within 24 hours. Shall I do that?\nCustomer: Yes please.\nAgent: Done. Your ticket number is QS-10237. You will receive a callback within 24 hours."
+  },
+  {
+    "customer_name": "Farhan Sheikh",
+    "channel": "chat",
+    "language": "en",
+    "status": "open",
+    "transcript": "Customer: Hi your delivery guy was very rude to me today. I want to complain.\nAgent: Hi Farhan, I sincerely apologize for the experience you had. This is not the behavior we expect from our delivery partners.\nCustomer: He was shouting at me for no reason. I want a compensation.\nAgent: I completely understand how upsetting this must have been. I am escalating this complaint to our logistics team right away. They will investigate and get back to you within 24 hours.\nCustomer: And what about compensation?\nAgent: Our team will review and get back to you with the resolution options available. I cannot promise a specific compensation right now but your complaint is taken very seriously.\nCustomer: Fine. Hope someone actually calls.\nAgent: Absolutely, someone from the escalation team will call you. Your ticket reference is QS-10238."
+  }
+]
